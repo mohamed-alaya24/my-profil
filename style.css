@@ -1,0 +1,339 @@
+/* style.css - Profil de Mohamed Ben Alaya */
+/* Style épuré inspiré du design fourni */
+
+/* 1. Google Fonts & Reset */
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 2. Global Styles */
+body {
+    background-color: #f4f4f4;
+    font-family: 'Open Sans', sans-serif;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0;
+    padding: 40px 20px;
+}
+
+/* 3. Card Container - tous les blocs principaux */
+.profile-card,
+.bio,
+.skills-section,
+.hobbies-section,
+.social-section,
+.footer {
+    background: white;
+    padding: 40px;
+    margin-bottom: 20px;
+    width: 100%;
+    max-width: 600px;
+    text-align: center;
+    border-radius: 4px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+/* Pour la grille des sections, on garde les mêmes blocs individuellement */
+.grid-sections {
+    display: block;
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.skills-section,
+.hobbies-section {
+    margin-bottom: 20px;
+}
+
+/* 4. Avatar / Profile Image */
+.avatar {
+    margin: 20px 0;
+}
+
+.avatar i {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background: #e0e0e0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 90px;
+    color: #4E5383;
+    margin: 0 auto;
+    object-fit: cover;
+}
+
+/* Si vous utilisez une vraie image plus tard */
+.avatar img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* 5. Typography */
+h1 {
+    color: #4E5383;
+    font-size: 32px;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+.tagline {
+    color: #777;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+h2, .section-title h2 {
+    color: #98C9A3;
+    font-weight: bold;
+    font-size: 24px;
+}
+
+.section-title {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.section-title i {
+    color: #98C9A3;
+    font-size: 24px;
+}
+
+p {
+    line-height: 1.6;
+    font-size: 18px;
+    color: #555;
+}
+
+.bio p {
+    text-align: center;
+}
+
+strong {
+    color: #4E5383;
+}
+
+/* 6. Skills badges - adaptés au style sobre */
+.skills-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.skill-badge {
+    background: #f0f0f0;
+    padding: 8px 18px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #4E5383;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.2s ease;
+}
+
+.skill-badge i {
+    color: #98C9A3;
+    font-size: 14px;
+}
+
+.skill-badge:hover {
+    background: #e0e0e0;
+    transform: translateY(-2px);
+}
+
+.skill-note {
+    font-size: 14px;
+    color: #777;
+    border-top: 1px solid #eee;
+    padding-top: 15px;
+    margin-top: 5px;
+}
+
+/* 7. Hobbies list - style propre */
+.hobbies-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: left;
+}
+
+.hobby-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: #fafafa;
+    padding: 12px 18px;
+    border-radius: 12px;
+    transition: 0.2s;
+}
+
+.hobby-item:hover {
+    background: #f0f0f0;
+    transform: translateX(5px);
+}
+
+.hobby-icon {
+    width: 48px;
+    height: 48px;
+    background: #eef2f5;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    color: #98C9A3;
+}
+
+.hobby-text h3 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #4E5383;
+    margin-bottom: 4px;
+}
+
+.hobby-text p {
+    font-size: 14px;
+    color: #777;
+    line-height: 1.4;
+}
+
+/* 8. Social Links - comme le style demandé */
+.social-links {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin: 20px 0;
+}
+
+.social-links li a {
+    color: #ccc;
+    font-size: 28px;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.social-links li a:hover {
+    color: #7279E1;
+}
+
+/* Version alternative si vous utilisez des divs au lieu de ul/li */
+.social-link-list {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin: 20px 0;
+}
+
+.social-icon {
+    color: #ccc;
+    font-size: 28px;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.social-icon:hover {
+    color: #7279E1;
+}
+
+/* 9. Bouton style "Discover" / Discord */
+.btn-main, .discord-btn {
+    display: inline-block;
+    background-color: #7279E1;
+    color: white;
+    padding: 12px 28px;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 16px;
+    margin-top: 10px;
+    transition: background 0.3s ease;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-main:hover, .discord-btn:hover {
+    background-color: #5b62c0;
+    color: white;
+}
+
+/* Infos supplémentaires */
+.extra-info {
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px solid #eee;
+    font-size: 14px;
+    color: #777;
+}
+
+.extra-info i {
+    color: #98C9A3;
+    margin-right: 6px;
+}
+
+.quote {
+    font-style: italic;
+    margin-top: 12px;
+    font-size: 14px;
+    color: #888;
+}
+
+/* Footer */
+.footer {
+    background: white;
+    padding: 20px;
+    text-align: center;
+    font-size: 12px;
+    color: #aaa;
+    margin-top: 10px;
+}
+
+/* 10. Responsive */
+@media (max-width: 650px) {
+    .profile-card, .bio, .skills-section, .hobbies-section, .social-section, .footer {
+        padding: 25px;
+    }
+    
+    h1 {
+        font-size: 26px;
+    }
+    
+    h2, .section-title h2 {
+        font-size: 20px;
+    }
+    
+    p {
+        font-size: 16px;
+    }
+    
+    .hobby-item {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .social-links {
+        gap: 15px;
+    }
+    
+    .social-links li a {
+        font-size: 24px;
+    }
+}
